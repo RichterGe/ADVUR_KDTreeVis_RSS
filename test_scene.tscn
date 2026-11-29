@@ -55,6 +55,10 @@ script = ExtResource("2_flycam")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.4061875, -7.1525574e-07, -1.2520919)
 mesh = SubResource("BoxMesh_wc2o2")
 
+[node name="BoxMesh2" type="MeshInstance3D" parent="SceneGeometry" unique_id=2059151310]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.4061875, 4.7639475, -1.2520919)
+mesh = SubResource("BoxMesh_wc2o2")
+
 [node name="SphereMesh" type="MeshInstance3D" parent="SceneGeometry" unique_id=952606446]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.4617925, 2.3841858e-07, -2.539948)
 mesh = SubResource("SphereMesh_3j7ag")

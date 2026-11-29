@@ -23,7 +23,6 @@ public static class KdTreeBuilder
             float splitPosition = MedianCentroid(triangles, indices, axis, sortBuffer);
 
             // Triangles spanning an earlier split plane can pull the median outside this cell, so we just make it a leaf
-            // could also fallback to different axis or algorithm
             if (splitPosition <= bounds.Position[axis] || splitPosition >= bounds.End[axis])
                 return KdTreeNode.CreateLeaf(bounds, indices);
 
@@ -42,6 +41,7 @@ public static class KdTreeBuilder
             }
 
             //if all tris are in a left/right child the split is effectively pointless -> just make a leaf
+            // could also fallback to different axis or algorithm
             if (leftCount == indices.Length || rightCount == indices.Length)
                 return KdTreeNode.CreateLeaf(bounds, indices);
 
